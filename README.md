@@ -30,7 +30,7 @@ Pastikan Python 3 telah terinstal.
 Jalankan perintah berikut:
 
 ```bash
-python static_distribution.py
+python index.py
 ```
 
 ## Penjelasan Program
@@ -45,8 +45,6 @@ Program membagi 20 task ke dalam 4 worker dengan distribusi yang tidak merata.
 Setiap worker menjalankan task yang telah ditentukan sejak awal dan tidak dapat mengambil task dari worker lain.
 
 ## Hasil Eksekusi
-
-Tambahkan screenshot hasil program pada folder `screenshots`.
 
 ![Output Program](screenshots/output.png)
 
